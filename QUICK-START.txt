@@ -1,0 +1,65 @@
+=====================================================
+     SPECMAP 3.3.2 - QUICK START GUIDE
+=====================================================
+
+WHAT IS SPECMAP?
+----------------
+A project management framework for AI-assisted development.
+It helps AI assistants maintain context across sessions.
+
+
+INSTALLATION (2 MINUTES)
+------------------------
+
+OPTION A - Setup Script (Recommended):
+
+  Windows:
+    1. Open PowerShell
+    2. cd to the scripts folder
+    3. Run: .\specmap-setup.ps1 -Mode new -ProjectName "my-app"
+
+  Mac/Linux:
+    1. Open Terminal
+    2. cd to the scripts folder
+    3. Run: chmod +x specmap-setup.sh
+    4. Run: ./specmap-setup.sh new my-app
+
+OPTION B - Manual:
+
+    1. Copy templates/specmap-starter/* to your project
+    2. Replace {{PLACEHOLDER}} values in the files
+    3. Done!
+
+
+USING SPECMAP
+-------------
+
+Open your project in Claude Code, then use:
+
+    /specify [feature]  - Create a feature specification
+    /clarify [id]       - Resolve ambiguities
+    /plan [id]          - Create implementation plan
+    /tasks [id]         - Break into tasks
+    /track              - Update progress
+
+
+THE GOLDEN RULE
+---------------
+
+    Update progress.md after EVERY action.
+
+This is your save file. Any AI can read it and continue.
+
+
+NEED MORE HELP?
+---------------
+
+    docs/GETTING-STARTED.md  - Full setup guide
+    docs/RULEMAP-GUIDE.md    - How to write specs
+    docs/FAQ.md              - Common questions
+    examples/sample-spec.md  - Example specification
+
+
+=====================================================
+     Ready to build something great!
+=====================================================
